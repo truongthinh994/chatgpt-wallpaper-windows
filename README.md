@@ -1,6 +1,6 @@
 # ChatGPT Wallpaper cho Windows
 
-Đổi hình nền cửa sổ ChatGPT và Codex Desktop bằng ảnh, video của bạn hoặc 8 nền chuyển sắc có sẵn.
+Đổi hình nền cửa sổ ChatGPT và Codex Desktop bằng 21 nền có sẵn hoặc bằng ảnh và video riêng của bạn. Bộ cài đã chứa toàn bộ thư viện, bạn chỉ cần tải một tệp.
 
 **[Tải bộ cài Windows x64 (.msi)](https://github.com/truongthinh994/chatgpt-wallpaper-windows/releases/latest/download/ChatGPT-Wallpaper-x64.msi)** · [Xem phiên bản và mã SHA-256](https://github.com/truongthinh994/chatgpt-wallpaper-windows/releases/latest)
 
@@ -12,6 +12,20 @@ Cần Windows x64, ứng dụng ChatGPT Desktop tương thích (gói `OpenAI.Cod
 2. Mở **Start → Wallpaper Studio**. Chọn một nền rồi bấm **Dùng trên ChatGPT**.
 3. Nếu ứng dụng hỏi mở lại ChatGPT, hãy lưu công việc và chờ các tác vụ đang chạy hoàn tất trước khi đồng ý.
 4. Những lần sau, mở **Start → ChatGPT Wallpaper** để bật nền. Nhấn **Alt + Shift + T** để chỉnh nhanh khi nền đang bật.
+
+## Bật hoặc tắt hình nền động
+
+Trong **Wallpaper Studio**, chọn mẫu có biểu tượng phát rồi bật **Phát video**. Tắt tùy chọn này để dùng ảnh tĩnh tương ứng. Chọn **Dùng trên ChatGPT** hoặc **Lưu và áp dụng** để xác nhận.
+
+| Loại nền | Mẫu có sẵn |
+| --- | --- |
+| 11 mẫu có cả ảnh và video | Crystal Eyes, Pine Forest, Persica, Misty Pine Forest, Horizon 4K, Koi Pond Magic, Starry Sky City, Cloud & Night, Autumn First Snow, Gemini-chan Live, Furina Live |
+| 1 mẫu ảnh tĩnh | WLOP Cosmic |
+| 9 nền chuyển sắc | Midnight Obsidian, Aurora, Dusk, Midnight, Lagoon, Rose Quartz, Pine, Iris, Graphite |
+
+Để cập nhật từ bản 0.8.1, mở **Wallpaper Restore**, đóng Studio rồi chạy bộ cài mới. Không cần gỡ bản cũ trước.
+
+Bộ preset gốc lấy từ [Antigravity Custom Theme Mod (Tawa)](https://github.com/furinamikuvn/antigravity-custom-theme-mod). Bộ cài có kèm tệp ghi công và giấy phép trong thư mục `licenses`.
 
 ## Dùng ảnh hoặc video của bạn
 
